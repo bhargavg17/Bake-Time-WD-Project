@@ -1,0 +1,2 @@
+/* The order form is embedded directly from Formspace in index.html.
+   This legacy config file is not used by the current site. */

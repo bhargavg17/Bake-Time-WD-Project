@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10243c">
+  <meta name="description" content="Freshly made cakes, bento cakes and personalised gifts from Bake Time in Palghar, Maharashtra. Made with care. Ordered just for you.">
+  <title>Bake Time — Delight in Every Bite</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Bake Time home">
+      <img src="assets/logo/logo.png" alt="Bake Time logo">
+      <span class="brand-copy"><strong>Bake Time</strong><small>Delight in every bite.</small></span>
+    </a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+      <a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#about">Our story</a><a href="#contact">Contact</a>
+      <a class="nav-instagram" href="https://www.instagram.com/baketime_2026/" target="_blank" rel="noopener" aria-label="Visit Bake Time on Instagram">Instagram ↗</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> MADE FRESH IN PALGHAR</p>
+        <h1>Delight in<br><em>Every Bite.</em></h1>
+        <p class="hero-intro">Thoughtful cakes and little luxuries, made fresh and made personal. For the moments worth making a little sweeter.</p>
+        <div class="hero-actions"><a class="button button-gold" href="#menu">Explore our menu <span>↗</span></a><a class="text-link" href="https://www.instagram.com/baketime_2026/" target="_blank" rel="noopener">Order on Instagram <span>↗</span></a></div>
+        <div class="hero-note"><span class="note-line"></span><span>MADE TO ORDER · PICKUP OR DELIVERY</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-photo"><img src="assets/cakes/about.jpg" alt="Bake Time cake and gift arrangement" fetchpriority="high"></div>
+        <div class="hero-stamp"><span>MADE WITH</span><b>♡</b><span>CARE</span></div>
+        <div class="art-caption">A little sweetness<br>goes a long way.</div>
+      </div>
+      <div class="hero-bottom"><span>PALGHAR, MAHARASHTRA</span><span>SCROLL TO EXPLORE ↓</span><span>01 — 06</span></div>
+    </section>
+
+    <section class="intro-strip"><p>GOOD THINGS TAKE A LITTLE <em>BAKING.</em></p><span>Freshly made · Personalised · Delivered with care</span></section>
+
+    <section class="section menu-section" id="menu">
+      <div class="section-head"><div><p class="eyebrow">A MENU MADE FOR YOU</p><h2>Find your <em>favourite.</em></h2></div><p>From celebration cakes to just-because treats, every order is made fresh and finished with care.</p></div>
+      <div class="filters" role="group" aria-label="Filter menu by category">
+        <button class="filter active" data-filter="all">All</button><button class="filter" data-filter="cakes">Cakes</button><button class="filter" data-filter="bento">Bento cakes</button><button class="filter" data-filter="donuts">Donuts</button><button class="filter" data-filter="cheesecakes">Cheesecakes</button><button class="filter" data-filter="cookies">Cookies</button><button class="filter" data-filter="brownies">Brownies</button><button class="filter" data-filter="bomboloni">Bomboloni</button><button class="filter" data-filter="chocolates">Chocolates</button><button class="filter" data-filter="bouquets">Bouquets</button>
+      </div>
+      <div class="product-grid" id="product-grid">
+        <article class="product-card" data-category="cakes"><div class="product-photo"><img class="cover-image" src="assets/cakes/custom-cake-01.jpg" alt="Custom celebration cake by Bake Time" loading="lazy"></div><div class="product-info"><div><h3>Customised Cakes</h3><p>Designed around your moment, flavour and ideas.</p></div><span class="price">₹500<span> onwards</span></span></div><a class="card-link" href="#contact" data-product="Customised Cakes">Make it yours <span>↗</span></a></article>
+        <article class="product-card" data-category="bento"><div class="product-photo"><img class="cover-image" src="assets/bento-cakes/bento-01.jpg" alt="Personalised Bake Time bento cake" loading="lazy"></div><div class="product-info"><div><h3>Bento Cakes</h3><p>A small cake for a very good reason.</p></div><span class="price">₹500<span> onwards</span></span></div><a class="card-link" href="#bento-gallery">See the collection <span>↗</span></a></article>
+        <article class="product-card" data-category="donuts"><div class="product-photo"><img class="cover-image" src="assets/donuts/donut-01.jpg" alt="Chocolate donut by Bake Time" loading="lazy"></div><div class="product-info"><div><h3>Donuts</h3><p>Freshly made little rings of joy.</p></div><span class="price">₹100<span> onwards</span></span></div><a class="card-link" href="#donuts-gallery">Explore donuts <span>↗</span></a></article>
+        <article class="product-card" data-category="cheesecakes"><div class="product-photo"><img class="cover-image" src="assets/cheesecakes/cheesecake-01.jpg" alt="Bake Time cheesecake jars" loading="lazy"></div><div class="product-info"><div><h3>Cheesecakes</h3><p>Velvety cheesecake jars and more.</p></div><span class="price">₹200<span> onwards</span></span></div><a class="card-link" href="#cheesecake-gallery">Explore cheesecakes <span>↗</span></a></article>
+        <article class="product-card" data-category="cookies"><div class="product-photo"><img class="cover-image" src="assets/cookies/cookies.jpg" alt="Fresh Bake Time cookies" loading="lazy"></div><div class="product-info"><div><h3>Cookies</h3><p>A little something for your tea break.</p></div><span class="price">₹300<span> onwards</span></span></div><a class="card-link" href="#contact" data-product="Cookies">Enquire to order <span>↗</span></a></article>
+        <article class="product-card" data-category="brownies"><div class="product-photo"><img class="cover-image" src="assets/brownies/brownies.jpg" alt="Chocolate brownies by Bake Time" loading="lazy"></div><div class="product-info"><div><h3>Brownies</h3><p>Classic or sugar-free, baked fresh.</p></div><span class="price">Enquire</span></div><a class="card-link" href="#contact" data-product="Brownies">Enquire to order <span>↗</span></a></article>
+        <article class="product-card" data-category="bomboloni"><div class="product-photo"><img class="cover-image" src="assets/bomboloni/bomboloni.jpg" alt="Freshly filled Bake Time bomboloni" loading="lazy"></div><div class="product-info"><div><h3>Bomboloni</h3><p>Soft, filled and made for sharing.</p></div><span class="price">Enquire</span></div><a class="card-link" href="#contact" data-product="Bomboloni">Enquire to order <span>↗</span></a></article>
+        <article class="product-card" data-category="chocolates"><div class="product-photo"><img class="cover-image" src="assets/chocolates/chocolates.jpg" alt="Hand-finished Bake Time chocolates" loading="lazy"></div><div class="product-info"><div><h3>Chocolates</h3><p>Sweet details for gifting and celebrating.</p></div><span class="price">Enquire</span></div><a class="card-link" href="#contact" data-product="Chocolates">Enquire to order <span>↗</span></a></article>
+        <article class="product-card" data-category="bouquets"><div class="product-photo"><img class="cover-image" src="assets/bouquets/flower-bouquet.jpg" alt="Personalised flower and chocolate bouquet" loading="lazy"></div><div class="product-info"><div><h3>Gift Bouquets</h3><p>Flowers, chocolates or a little of both.</p></div><span class="price">₹800<span>–₹1,000 onwards</span></span></div><a class="card-link" href="#bouquet-gallery">Create a custom gift <span>↗</span></a></article>
+      </div>
+      <div class="menu-foot"><span>Not sure what to choose? Tell us what you have in mind.</span><a class="text-link" href="#contact">Let’s plan it together ↗</a></div>
+    </section>
+
+    <section class="feature-bento gallery-feature" id="bento-gallery"><div class="feature-copy"><p class="eyebrow">SMALL CAKE, BIG FEELING</p><h2>Bento cakes,<br><em>made personal.</em></h2><p>Sweet little cakes with room for your own message, colours and finishing touches. Made for birthdays, surprises and ordinary Tuesdays.</p><div class="feature-meta"><strong>₹500 onwards</strong><span>Custom designs · Advance order</span></div><a class="button button-light" href="#contact" data-product="Bento Cakes">Order this cake <span>↗</span></a></div><div class="photo-mosaic bento-mosaic"><div class="large-placeholder"><img src="assets/bento-cakes/bento-01.jpg" alt="Chocolate bento cake with a birthday message" loading="lazy"></div><div class="small-placeholder"><img src="assets/bento-cakes/bento-02.jpg" alt="Custom bento cake with a celebration design" loading="lazy"></div><div class="small-placeholder"><img src="assets/bento-cakes/bento-03.jpg" alt="Bento birthday cake by Bake Time" loading="lazy"></div></div></section>
+
+    <section class="gallery-section section" id="gallery"><div class="section-head"><div><p class="eyebrow">MADE FOR YOUR MOMENT</p><h2>A gallery of <em>good things.</em></h2></div><a class="text-link" href="https://www.instagram.com/baketime_2026/" target="_blank" rel="noopener">See more on Instagram ↗</a></div>
+      <div class="gallery-tabs" role="group" aria-label="Choose gallery category"><button class="gallery-tab active" data-gallery="all">Everything</button><button class="gallery-tab" data-gallery="cakes">Cakes</button><button class="gallery-tab" data-gallery="bento">Bento cakes</button><button class="gallery-tab" data-gallery="donuts">Donuts</button><button class="gallery-tab" data-gallery="cheesecakes">Cheesecakes</button><button class="gallery-tab" data-gallery="bouquets">Gifting</button></div>
+      <div class="gallery-grid">
+        <div class="gallery-tile tall" data-gallery-item="cakes"><img src="assets/cakes/custom-cake-01.jpg" alt="Two-tier floral customised cake" loading="lazy"><p>Customised cakes</p></div>
+        <div class="gallery-tile" data-gallery-item="cakes"><img src="assets/cakes/custom-cake-02.jpg" alt="Personalised celebration cake by Bake Time" loading="lazy"><p>Made for your moment</p></div>
+        <div class="gallery-tile" data-gallery-item="bento"><img src="assets/bento-cakes/bento-02.jpg" alt="Personalised bento cake" loading="lazy"><p>Bento cakes</p></div>
+        <div class="gallery-tile" data-gallery-item="donuts"><img src="assets/donuts/donut-02.jpg" alt="Chocolate and vanilla decorated donut" loading="lazy"><p>Fresh donuts</p></div>
+        <div class="gallery-tile" data-gallery-item="cheesecakes"><img src="assets/cheesecakes/cheesecake-02.jpg" alt="Gift-ready cheesecake jars" loading="lazy"><p>Cheesecake jars</p></div>
+        <div class="gallery-tile" data-gallery-item="bouquets"><img src="assets/bouquets/flower-bouquet.jpg" alt="Flower and chocolate gift bouquet" loading="lazy"><p>Personalised bouquets</p></div>
+        <div class="gallery-tile" data-gallery-item="bouquets"><img src="assets/bouquets/gift-combination.jpg" alt="Bake Time cake, cookies and cheesecake gift box" loading="lazy"><p>Flowers, cake &amp; chocolate</p></div>
+      </div>
+    </section>
+
+    <section class="donut-feature gallery-feature" id="donuts-gallery"><div class="donut-copy"><p class="eyebrow">A LITTLE EVERYDAY MAGIC</p><h2>Good things<br>come in <em>rings.</em></h2><p>Our donuts are freshly made and ready for your favourite flavours and finishes. Ask us what’s available for your date.</p><div class="feature-meta"><strong>₹100 onwards</strong><span>Designs vary · Made fresh</span></div><a class="button button-gold" href="#contact" data-product="Donuts">Enquire about donuts <span>↗</span></a></div><div class="donut-gallery"><div class="donut-placeholder product-photo"><img class="cover-image" src="assets/donuts/donut-01.jpg" alt="Chocolate donut with gold sprinkles" loading="lazy"></div><div class="donut-placeholder product-photo"><img class="cover-image" src="assets/donuts/donut-02.jpg" alt="Chocolate and vanilla donut" loading="lazy"></div><div class="donut-placeholder product-photo"><img class="cover-image" src="assets/donuts/donut-03.jpg" alt="Pink and white decorated donut" loading="lazy"></div></div></section>
+
+    <section class="section cheesecake-section" id="cheesecake-gallery"><div class="section-head"><div><p class="eyebrow">A SPOONFUL OF SOMETHING LOVELY</p><h2>Cheesecake, <em>layered.</em></h2></div><p>Silky, creamy and ready to make the afternoon better. Ask about available jar flavours and designs.</p></div><div class="cheesecake-gallery"><div class="cheesecake-image"><img src="assets/cheesecakes/cheesecake-01.jpg" alt="Chocolate cheesecake jars by Bake Time" loading="lazy"></div><div class="cheesecake-image"><img src="assets/cheesecakes/cheesecake-02.jpg" alt="Cheesecake jars prepared as gifts" loading="lazy"></div><div class="cheesecake-aside"><span class="mini-star">✳</span><p class="eyebrow">A LITTLE TREAT, ANY DAY</p><h3>Save a spoon<br>for the <em>good bit.</em></h3><strong>₹200 onwards</strong><a class="text-link" href="#contact" data-product="Cheesecakes">Enquire about flavours ↗</a></div></div></section>
+
+    <section class="bouquet-feature gallery-feature" id="bouquet-gallery"><div class="bouquet-copy"><p class="eyebrow">GIFTING, WITH A LITTLE MORE HEART</p><h2>Make it a<br><em>moment.</em></h2><p>Pair flowers with chocolates, add a cake, or tell us who it’s for. We’ll help you put together something personal.</p><div class="feature-meta"><strong>₹800–₹1,000 onwards</strong><span>Final price depends on your selection</span></div><a class="button button-light" href="#contact" data-product="Custom Gift Bouquet">Create your custom gift <span>↗</span></a></div><div class="bouquet-gallery"><div class="bouquet-photo"><img src="assets/bouquets/flower-bouquet.jpg" alt="Flower bouquet paired with chocolates" loading="lazy"></div><div class="bouquet-photo"><img src="assets/bouquets/gift-combination.jpg" alt="Bake Time personalised gift selection" loading="lazy"></div><div class="bouquet-photo"><img src="assets/chocolates/chocolates.jpg" alt="Hand-finished chocolates for gifting" loading="lazy"></div></div></section>
+
+    <section class="why-section section"><div class="why-intro"><p class="eyebrow">THE BAKE TIME WAY</p><h2>Made with care.<br><em>Made for you.</em></h2><p>Small-batch baking and thoughtful gifting, with the details shaped around what you love.</p><a class="text-link" href="#about">A little about us ↗</a></div><div class="reasons"><article><span>01</span><div><h3>Freshly made at home</h3><p>Prepared fresh for your order, with care at every step.</p></div></article><article><span>02</span><div><h3>Your idea, your design</h3><p>Custom cakes shaped around your occasion and inspiration.</p></div></article><article><span>03</span><div><h3>Quality ingredients</h3><p>Good ingredients are where every lovely bite begins.</p></div></article><article><span>04</span><div><h3>Personal gifts, thoughtfully paired</h3><p>Cakes, chocolates and flowers come together in your own way.</p></div></article></div></section>
+
+    <section class="about-section" id="about"><div class="about-photo"><img src="assets/cakes/about.jpg" alt="White and gold celebration cake made by Bake Time" loading="lazy"></div><div class="about-copy"><p class="eyebrow">A HOME BAKERY IN PALGHAR</p><h2>For your big days<br>and <em>little joys.</em></h2><p>Bake Time is a home-based bakery and gifting business in Palghar, Maharashtra. We make fresh treats, customised cakes and personal gifts to help make your moments feel like yours.</p><p>Every order starts with a conversation. Share the flavour, design or idea you have in mind, and we’ll work out the details together.</p><a class="button button-outline" href="#contact">Tell us what you’re celebrating <span>↗</span></a></div></section>
+
+    <section class="delivery-section"><div><p class="eyebrow">FROM OUR HOME TO YOURS</p><h2>Pickup or delivery,<br><em>made easy.</em></h2></div><div class="delivery-details"><article><span>01 / PICKUP</span><h3>Free pickup</h3><p>Pick up your order in Palghar. We’ll share the collection details when your order is confirmed.</p></article><article><span>02 / DELIVERY</span><h3>Delivery, by arrangement</h3><p>Palghar and areas towards Mumbai. Charges depend on the order and distance; availability is confirmed with the owner.</p></article><article><span>03 / PLAN AHEAD</span><h3>Give us 1–2 days</h3><p>Please place your order at least 1–2 days in advance. Custom designs may need more notice.</p></article></div></section>
+
+    <section class="order-section" id="contact"><div class="order-intro"><p class="eyebrow">LET’S MAKE SOMETHING SPECIAL</p><h2>Your next lovely<br>thing starts <em>here.</em></h2><p>Share a few details and we’ll get back to you about your order. For inspiration or the quickest chat, you can also find us on Instagram.</p><a class="button button-light" href="https://www.instagram.com/baketime_2026/" target="_blank" rel="noopener">Order on Instagram <span>↗</span></a><div class="payment-note"><span>PAYMENT</span><p>40% advance payment to confirm your order. The remaining 60% is payable at pickup or delivery. No online payment is collected here.</p></div></div>
+      <div class="order-form formspace-card">
+        <div class="form-heading"><h3>Tell us about your order</h3><span>BAKE TIME</span></div>
+        <div class="formspace-host" data-formspace="https://bold-tulip-353.forms.space/bake-time-form-90ubck"></div>
+      </div>
+      <script src="https://formspace.com/embed.js" defer crossorigin></script>
+    </section>
+    <section class="cancel-policy"><span>PROPOSED CANCELLATION POLICY · TO BE CONFIRMED</span><p>Cancellation requests can be made before preparation begins. A cancellation may not be accepted once preparation has started. Please discuss and agree on any refund arrangements directly with the owner.</p></section>
+  </main>
+  <footer class="site-footer"><div class="footer-brand"><a class="brand" href="#home"><img src="assets/logo/logo.png" alt="Bake Time logo"><span class="brand-copy"><strong>Bake Time</strong><small>Delight in every bite.</small></span></a><p>Thoughtful bakes and gifts,<br>made fresh in Palghar.</p></div><div class="footer-nav"><span>EXPLORE</span><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#about">Our story</a></div><div class="footer-nav"><span>GET IN TOUCH</span><a href="#contact">Order enquiry</a><a href="https://www.instagram.com/baketime_2026/" target="_blank" rel="noopener">Instagram ↗</a><p>Pickup is free · Delivery by arrangement</p></div><div class="footer-bottom"><span>© <span id="year"></span> Bake Time · Palghar, Maharashtra</span><span>Delight in every bite.</span><a href="#home">BACK TO TOP ↑</a></div></footer>
+</body>
+</html>
